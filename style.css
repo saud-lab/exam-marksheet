@@ -1,0 +1,78 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container{
+  height: fit-content;
+  width: fit-content;
+  align-items: center;
+  text-align: center;
+  padding: 10px;
+  background-color: gainsboro;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px black;
+}
+.h1{
+    text-align: center;
+}
+h3{
+    text-align: center;
+    color: red;
+}
+.group{
+text-align: right;
+}
+.seatno{
+text-align: right;
+}
+.district{
+  text-align: left;
+  margin: 7px;
+}
+.institude{
+  text-align: left;
+   margin: 7px;
+}
+.father{
+  text-align: left;
+   margin: 7px;
+}
+.name{
+  text-align: left;
+   margin: 7px;
+}
+.cast{
+  text-align: left;
+   margin: 7px;
+}
+.table{
+  height: 300px;
+  width: 400px;
+}
+
+.result {
+  text-align: left;
+  margin: 5px;
+}
+
+.precentage {
+  text-align: left;
+  margin: 5px;
+}
+.date{
+  text-align: left;
+  margin: 5px;
+}
+/* footer .cer,.num{
+display: inline-block;
+}  */
+  img{
+    height: 100px;
+    width: 100px;
+  }
+  .footer{
+    display: flex;
+    margin-left: 30px;
+  }
